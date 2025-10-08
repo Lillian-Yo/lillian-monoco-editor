@@ -1,0 +1,21 @@
+{
+  "name": "@monaco-editor-wrapper/vue",
+  "version": "0.1.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@monaco-editor-wrapper/core": "workspace:*",
+    "monaco-editor": "^0.45.0"
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
+  "devDependencies": {
+    "vue": "^3.4.15",
+    "typescript": "^5.3.3"
+  }
+}
