@@ -1,6 +1,6 @@
 # Apache Spark SQL Language Support
 
-This document provides comprehensive guidance on using the built-in Apache Spark SQL language support in the Monaco Editor wrapper library.
+This document provides comprehensive guidance on using the built-in Apache Spark SQL language support available in the Monaco Editor wrapper library.
 
 ## Overview
 
