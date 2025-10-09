@@ -5,7 +5,8 @@
   "types": "./dist/index.d.ts",
   "scripts": {
     "build": "tsc",
-    "dev": "tsc --watch"
+    "dev": "tsc --watch",
+    "test": "pnpm run build && node --loader ./tests/monaco-loader.mjs --test tests/**/*.test.mjs"
   },
   "dependencies": {
     "monaco-editor": "^0.45.0"

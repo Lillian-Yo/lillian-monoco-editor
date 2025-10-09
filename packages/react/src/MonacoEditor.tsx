@@ -85,19 +85,23 @@ const MonacoEditor = forwardRef<MonacoEditorRef, MonacoEditorProps>((props, ref)
 
     editorManagerRef.current = manager;
     editorRef.current = editor;
-
-    // Setup onChange listener
-    if (onChange) {
-      const disposable = editor.onDidChangeModelContent(() => {
-        onChange(editor.getValue());
-      });
-
-      // Cleanup
-      return () => {
-        disposable.dispose();
-      };
-    }
   }, []); // Only run once on mount
+
+  // Setup onChange listener and keep it in sync with the latest handler
+  useEffect(() => {
+    const editor = editorRef.current;
+    if (!editor || !onChange) {
+      return;
+    }
+
+    const disposable = editor.onDidChangeModelContent(() => {
+      onChange(editor.getValue());
+    });
+
+    return () => {
+      disposable.dispose();
+    };
+  }, [onChange]);
 
   // Call onMount callback
   useEffect(() => {

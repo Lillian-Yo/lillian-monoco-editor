@@ -179,7 +179,7 @@ setupWorkers([
 |------|------|--------|------|
 | value | string | '' | 编辑器内容 |
 | language | string | 'javascript' | 语言模式 |
-| theme | string | 'vs-dark' | 主题 |
+| theme | string | 'vs' | 主题 |
 | options | EditorOptions | {} | 编辑器配置 |
 | onChange | (value: string) => void | - | 内容变化回调 |
 | onMount | (editor) => void | - | 编辑器挂载回调 |
@@ -192,7 +192,7 @@ setupWorkers([
 |------|------|--------|------|
 | modelValue | string | '' | 编辑器内容（支持 v-model） |
 | language | string | 'javascript' | 语言模式 |
-| theme | string | 'vs-dark' | 主题 |
+| theme | string | 'vs' | 主题 |
 | options | EditorOptions | {} | 编辑器配置 |
 | width | string \| number | '100%' | 宽度 |
 | height | string \| number | '500px' | 高度 |
